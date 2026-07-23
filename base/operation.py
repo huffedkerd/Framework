@@ -31,7 +31,7 @@ class ParamOperation(Operation):
 
     def __init__(self, param: ndarray):
         super().__init__()
-        self.param == param
+        self.param = param
 
     def backward(self, output_grad: ndarray) -> ndarray:
         assert self.output.shape == output_grad.shape

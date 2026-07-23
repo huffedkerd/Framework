@@ -17,7 +17,7 @@ class LinearRegression:
 
     def forward_loss(self, X: ndarray, Y: ndarray) -> float:
         N = self.weight_multiply.forward(X)
-        P = self.bias_add(N)
+        P = self.bias_add.forward(N)
         loss = self.loss.forward(P, Y)
 
         return loss
