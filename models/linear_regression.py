@@ -8,6 +8,8 @@ from Framework.losses.mean_squared_error import MeanSquaredError
 class LinearRegression:
 
     def __init__(self, new_features: int):
+        np.random.seed(42)
+        
         W = np.random.randn(new_features, 1)
         B = np.random.randn(1, 1)
 
